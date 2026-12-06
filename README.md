@@ -28,8 +28,7 @@ Have a look at some of my (public) projects:
 - The top-10 EPFL Applied Data Analysis course project, on how players navigate Wikipedia: [Datastory Website](https://yannickdetrois.github.io/epfl-ada-datastory/)
 - LauzHack 2023 finalist, AXA "Best use of LLM" award, annotating slides with what the speaker said: [SpeakerNotes](https://github.com/wesleymth/LauzHack2023-SpeakerNotes)
 - BERT-generated synthetic data for fairer student-performance prediction: [ML4Science](https://github.com/CS-433/ml-project-2-losmodelosmatemagicos)
-- An interactive D3 website on natural disasters: [DisasterClass](https://com-480-data-visualization.github.io/project-2024-DisasterClass/)
-- And more to come...
+- An interactive D3 website on natural disasters: [DisasterClass](https://afrodeivid.github.io/project-2024-DisasterClass/)- And more to come...
 
 <br>
 
