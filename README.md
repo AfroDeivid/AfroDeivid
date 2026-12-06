@@ -16,7 +16,8 @@ __/\\\\\\\\\\\\_______________________________________________/\\\__
 
 <h3 align="center">AI/ML engineer with a scientific background 🔬, building AI and data tools that people actually use 🔎, ideally for sustainability and social causes 🌱</h3>
 
-<p align="center">MSc in Computational Neuroscience and Data Science at EPFL, after a BSc in Life Sciences Engineering. Since 2025, AI and Product Specialist at SustainSoft, a sustainability-reporting platform, working on its AI features end to end: retrieval and LLM pipelines, their evaluation, the data behind them and the product side. What drives me: the ecological transition, biodiversity and soft mobility, and social issues such as education, democracy and social justice.</p>
+MSc in Computational Neuroscience and Data Science at EPFL, after a BSc in Life Sciences Engineering. Since 2025, AI and Product Specialist at SustainSoft, a sustainability-reporting platform, working on its AI features end to end: retrieval and LLM pipelines, their evaluation, the data behind them and the product side.   
+What drives me: the ecological transition, biodiversity and soft mobility, and social issues such as education, democracy and social justice.</p>
 
 <br>
 
